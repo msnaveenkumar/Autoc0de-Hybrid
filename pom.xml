@@ -3,29 +3,29 @@
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
     <!-- General Information about the Framework -->
-    <name>Autoc0de - Open Source Web and API Automation Framework</name>
-    <description>Automation framework for web and API applications</description>
-    <inceptionYear>2024</inceptionYear>
+    <name>MediBank Test Automation Framework (MTAF)</name>
+    <description>Automation framework for web ,API and  DB applications</description>
+    <inceptionYear>2025</inceptionYear>
 
     <!-- Developers of the automation project -->
 
     <developers>
         <developer>
-            <id>jvitelli</id>
-            <name>Joel Vitelli</name>
-            <email>jvitelli92@gmail.com</email>
-            <timezone>Latam/Argentina</timezone>
+            <id>msnaveenkumar</id>
+            <name>Naveen Kumar M S</name>
+            <email>naveen.kumarms@medibank.au</email>
+            <timezone>Asia/Kolkata</timezone>
         </developer>
     </developers>
 
-    <groupId>com.automation.autoc0de</groupId>
-    <artifactId>Autoc0de-Hybrid</artifactId>
+    <groupId>com.automation.mtaf</groupId>
+    <artifactId>MTAF-Hybrid</artifactId>
     <version>1.0-SNAPSHOT</version>
 
     <properties>
         <!--suppress UnresolvedMavenProperty -->
-        <tagExecution>@ExampleTag</tagExecution>
-        <navigateUrl>https://underc0de.org/</navigateUrl>
+        <tagExecution>@LoginTests</tagExecution>
+        <navigateUrl>https://www.medibank.com.au/</navigateUrl>
         <apiBaseURL>https://pokeapi.co/api/v2</apiBaseURL>
         <selectedBrowser>Chromium</selectedBrowser>
     </properties>
